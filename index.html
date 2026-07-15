@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prafulla Sonawane | Research Scientist — Formulation</title>
+<meta name="description" content="Prafulla Sunil Sonawane — Research Scientist specializing in biopesticide and fertilizer formulation, scale-up, and GLP-driven R&D. Portfolio, experience and projects.">
+<meta name="keywords" content="Prafulla Sonawane, Research Scientist, Formulation, Biopesticide, Fertilizer, R&D, Scale-up, GLP, Privi Life Sciences">
+<meta name="author" content="Prafulla Sunil Sonawane">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Prafulla Sonawane | Research Scientist — Formulation">
+<meta property="og:description" content="Formulation R&D portfolio — biopesticides, fertilizers, scale-up, GLP, and analytical work.">
+<meta property="og:type" content="website">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230f172a'/%3E%3Ccircle cx='50' cy='30' r='8' fill='%2314b8a6'/%3E%3Ccircle cx='32' cy='62' r='8' fill='%2314b8a6'/%3E%3Ccircle cx='68' cy='62' r='8' fill='%2314b8a6'/%3E%3Cline x1='50' y1='30' x2='32' y2='62' stroke='%23ffffff' stroke-width='3'/%3E%3Cline x1='50' y1='30' x2='68' y2='62' stroke='%23ffffff' stroke-width='3'/%3E%3Cline x1='32' y1='62' x2='68' y2='62' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== LOADING SCREEN ===================== -->
+<div id="loader" class="loader">
+  <div class="loader-inner">
+    <svg class="loader-molecule" viewBox="0 0 100 100" width="70" height="70">
+      <circle cx="50" cy="20" r="7" class="lm-node"/>
+      <circle cx="20" cy="70" r="7" class="lm-node" style="animation-delay:.15s"/>
+      <circle cx="80" cy="70" r="7" class="lm-node" style="animation-delay:.3s"/>
+      <line x1="50" y1="20" x2="20" y2="70" class="lm-bond"/>
+      <line x1="50" y1="20" x2="80" y2="70" class="lm-bond"/>
+      <line x1="20" y1="70" x2="80" y2="70" class="lm-bond"/>
+    </svg>
+    <p>Synthesizing portfolio<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+  </div>
+</div>
+
+<!-- ===================== SCROLL PROGRESS ===================== -->
+<div class="scroll-progress"><div class="scroll-progress-bar" id="scrollBar"></div></div>
+
+<!-- ===================== CUSTOM CURSOR ===================== -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ===================== HEADER / NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">Prafulla<span class="logo-dot">.</span></a>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#research" class="nav-link">Research</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19"><circle cx="12" cy="12" r="4"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="5.6" y2="5.6"/><line x1="18.4" y1="18.4" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="5.6" y2="18.4"/><line x1="18.4" y1="5.6" x2="19.8" y2="4.2"/></g></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO SECTION ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <canvas id="particleCanvas"></canvas>
+    <div class="blur-circle bc-1"></div>
+    <div class="blur-circle bc-2"></div>
+    <svg class="floating-icon fi-1" viewBox="0 0 100 100"><circle cx="50" cy="20" r="6" class="mol-node"/><circle cx="25" cy="60" r="6" class="mol-node"/><circle cx="75" cy="60" r="6" class="mol-node"/><line x1="50" y1="20" x2="25" y2="60" class="mol-bond"/><line x1="50" y1="20" x2="75" y2="60" class="mol-bond"/></svg>
+    <svg class="floating-icon fi-2" viewBox="0 0 24 24"><path d="M9 2v6.5L4 18a2 2 0 0 0 1.8 3h12.4A2 2 0 0 0 20 18l-5-9.5V2" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="9" y1="2" x2="15" y2="2" stroke="currentColor" stroke-width="1.5"/></svg>
+    <svg class="floating-icon fi-3" viewBox="0 0 100 20"><polyline points="0,15 15,15 20,5 28,18 35,2 42,15 100,15" class="chart-line"/></svg>
+  </div>
+
+  <div class="hero-container">
+    <div class="hero-left">
+      <p class="hero-eyebrow reveal-up">BATCH R&amp;D-24 · FORMULATION SCIENCE</p>
+      <h1 class="hero-name reveal-up">Prafulla Sunil<br><span class="text-accent">Sonawane</span></h1>
+      <h2 class="hero-role reveal-up">
+        <span id="typedRole"></span><span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-tagline reveal-up">Formulating biopesticides &amp; fertilizers from bench to batch — driven by research rigor, GLP discipline, and a genuine love for the lab.</p>
+      <div class="hero-buttons reveal-up">
+        <a href="assets/Prafulla_Sonawane_Resume.pdf" download class="btn btn-primary">
+          <span>Download Resume</span>
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+        <a href="https://www.linkedin.com/in/prafullasonawane/" target="_blank" rel="noopener" class="btn-icon" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+        </a>
+      </div>
+      <div class="hero-quickstats reveal-up">
+        <div><span class="qs-num" data-count="2">0</span><span class="qs-label">Yrs Industry</span></div>
+        <div><span class="qs-num" data-count="9">0</span><span class="qs-label">Expertise Areas</span></div>
+        <div><span class="qs-num" data-count="9">0</span><span class="qs-label">Lab Instruments</span></div>
+      </div>
+    </div>
+
+    <div class="hero-right reveal-scale">
+      <div class="photo-frame">
+        <svg class="photo-ring" viewBox="0 0 320 320"><circle cx="160" cy="160" r="150"/></svg>
+        <div class="photo-glass">
+          <!-- Replace this placeholder automatically with user's professional image. Recommended: 800x800px, professional headshot, corporate/lab attire. -->
+          <img src="images/profile.jpg" alt="Prafulla Sunil Sonawane — Research Scientist" id="profileImg">
+        </div>
+        <span class="photo-badge">RESEARCH SCIENTIST</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===================== ABOUT SECTION ===================== -->
+<section class="section" id="about">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">01 · ABOUT</p>
+    <h2 class="section-title reveal-up">Precision in the pilot plant, curiosity at the bench</h2>
+
+    <div class="about-grid">
+      <div class="about-card glass reveal-up">
+        <p class="about-text">I'm a Research Scientist working in formulation R&amp;D, currently developing fertilizer and biopesticide formulations at Privi Life Sciences. My work spans granulation, dispersible powders, liquid concentrates and emulsions — from first bench trial through pilot-scale batch and technology transfer.</p>
+        <p class="about-text">I care about data integrity as much as I care about yield: every batch is documented, every deviation is traced, and every result is questioned before it's trusted. GLP isn't a checkbox for me — it's how good science stays reproducible.</p>
+        <div class="about-signature">
+          <svg viewBox="0 0 100 24" class="sig-line"><polyline points="2,18 15,18 20,4 26,22 32,2 38,18 50,18 55,10 60,18 98,18" /></svg>
+          <span>— chromatogram of a working week</span>
+        </div>
+      </div>
+
+      <div class="about-counters">
+        <div class="counter-card glass reveal-up">
+          <span class="counter-num" data-count="2">0</span>
+          <span class="counter-suffix">+</span>
+          <p>Years Experience</p>
+        </div>
+        <div class="counter-card glass reveal-up">
+          <span class="counter-num" data-count="6">0</span>
+          <span class="counter-suffix">+</span>
+          <p>Formulation Formats</p>
+        </div>
+        <div class="counter-card glass reveal-up">
+          <span class="counter-num" data-count="4">0</span>
+          <span class="counter-suffix"></span>
+          <p>Research Areas</p>
+        </div>
+        <div class="counter-card glass reveal-up">
+          <span class="counter-num" data-count="9">0</span>
+          <span class="counter-suffix">+</span>
+          <p>Lab Techniques</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mini Timeline -->
+    <div class="mini-timeline reveal-up">
+      <div class="mt-item">
+        <span class="mt-dot"></span>
+        <span class="mt-year">2021</span>
+        <span class="mt-label">B.Sc. Chemistry</span>
+      </div>
+      <div class="mt-item">
+        <span class="mt-dot"></span>
+        <span class="mt-year">2023</span>
+        <span class="mt-label">M.Sc. Organic Chemistry</span>
+      </div>
+      <div class="mt-item">
+        <span class="mt-dot active"></span>
+        <span class="mt-year">2024</span>
+        <span class="mt-label">Joined Privi Life Sciences</span>
+      </div>
+      <div class="mt-item">
+        <span class="mt-dot pulse"></span>
+        <span class="mt-year">Now</span>
+        <span class="mt-label">Research Scientist — Formulation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CORE EXPERTISE ===================== -->
+<section class="section section-alt" id="expertise">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">02 · CORE EXPERTISE</p>
+    <h2 class="section-title reveal-up">What I formulate, scale, and prove out</h2>
+
+    <div class="expertise-grid">
+      <!-- cards injected via JS-friendly static markup -->
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><path d="M9 2v6.5L4 18a2 2 0 0 0 1.8 3h12.4A2 2 0 0 0 20 18l-5-9.5V2" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="9" y1="2" x2="15" y2="2" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Biopesticide Formulations</h3>
+        <p>Incorporating biological actives into stable, field-ready delivery platforms.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Fertilizer Formulations</h3>
+        <p>N:P:K, silicon, micronutrient &amp; biostimulant blends tailored to crop needs.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <h3>Scale-Up</h3>
+        <p>Translating bench formulations into robust, reproducible pilot batches.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Pilot Production</h3>
+        <p>Managing pilot runs, defining CPPs/CQAs, supporting process validation.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <h3>Shelf-Life Studies</h3>
+        <p>Accelerated &amp; real-time stability, packaging compatibility, storage limits.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M21 12a9 9 0 1 1-9-9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>GLP</h3>
+        <p>Traceability, change control, and disciplined deviation/CAPA handling.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Quality Assurance</h3>
+        <p>Batch-level QA aligned to GLP to uphold consistent product integrity.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><path d="M4 12h6M14 12h6M9 6l6 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <h3>Technology Transfer</h3>
+        <p>Smooth, well-documented handoff from R&amp;D bench to manufacturing floor.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><path d="M6 2h9l3 3v17H6z" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="9" y1="9" x2="15" y2="9" stroke="currentColor" stroke-width="1.6"/><line x1="9" y1="13" x2="15" y2="13" stroke="currentColor" stroke-width="1.6"/><line x1="9" y1="17" x2="13" y2="17" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Batch Documentation</h3>
+        <p>Authoring BMR, BOM &amp; TTD records with full experimental traceability.</p>
+      </div>
+      <div class="expertise-card glass reveal-up">
+        <div class="ec-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 15l4-5 3 3 5-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Research Analysis</h3>
+        <p>Designing, executing and interpreting R&amp;D trials against real standards.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE SECTION ===================== -->
+<section class="section" id="experience">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">03 · EXPERIENCE</p>
+    <h2 class="section-title reveal-up">Where the formulations get made</h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass">
+          <span class="tl-duration">Jun 2024 — Present</span>
+          <h3 class="tl-role">Research Scientist</h3>
+          <p class="tl-company">Privi Life Sciences Pvt. Ltd. · Navi Mumbai</p>
+          <ul class="tl-list">
+            <li>Develop &amp; optimize fertilizer formulations — N:P:K ratios, silicon, macro/micronutrients &amp; biostimulants — tailored to crop needs, with FCO testing awareness.</li>
+            <li>Work across solid/granular (broadcasting, spheronized, extruded), dispersible/water-soluble powders (WDG, WSG, WP) and liquids &amp; emulsions (WSL, SC, EC, O/W, W/O, RTU).</li>
+            <li>Run accelerated &amp; real-time stability studies, assess packaging compatibility, and define storage recommendations.</li>
+            <li>Manage pilot-scale runs, define CPPs/CQAs, and support process validation &amp; batch standardization.</li>
+            <li>Author BMR/BOM/TTD documentation and maintain rigorous experimental data integrity.</li>
+            <li>Implement GLP — traceability, change control, deviations &amp; CAPA — and collaborate cross-functionally with production, QA/QC and supply chain.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot outline"></div>
+        <div class="timeline-content glass timeline-content-alt">
+          <span class="tl-duration">2021 — 2023</span>
+          <h3 class="tl-role">Academic Research</h3>
+          <p class="tl-company">Shri Shivaji Vidya Prasarak S. Science College · Dhule</p>
+          <ul class="tl-list">
+            <li>Researched biologically active derivatives of Isatin under Prof. Dr. K. M. Borse.</li>
+            <li>Built foundations in synthetic organic chemistry, characterization and lab methodology later applied to industrial formulation work.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TECHNICAL SKILLS ===================== -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">04 · TECHNICAL SKILLS</p>
+    <h2 class="section-title reveal-up">Instruments, methods &amp; day-to-day tools</h2>
+
+    <div class="skills-grid">
+      <div class="skills-bars reveal-up">
+        <div class="skill-bar-item">
+          <div class="sb-head"><span>Research &amp; Trial Design</span><span class="sb-pct">95%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-head"><span>GLP &amp; Documentation</span><span class="sb-pct">92%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-width="92"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-head"><span>Analytical Testing (HPLC/GC)</span><span class="sb-pct">85%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-head"><span>Process Optimization</span><span class="sb-pct">88%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-head"><span>Quality Control</span><span class="sb-pct">90%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-head"><span>Data Analysis (Excel)</span><span class="sb-pct">87%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-width="87"></div></div>
+        </div>
+      </div>
+
+      <div class="skills-circular reveal-up">
+        <div class="circ-skill">
+          <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="90"/></svg>
+          <span class="circ-label">HPLC</span>
+        </div>
+        <div class="circ-skill">
+          <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="82"/></svg>
+          <span class="circ-label">GC</span>
+        </div>
+        <div class="circ-skill">
+          <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="93"/></svg>
+          <span class="circ-label">Excel</span>
+        </div>
+        <div class="circ-skill">
+          <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="80"/></svg>
+          <span class="circ-label">PowerPoint</span>
+        </div>
+        <div class="circ-skill">
+          <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="85"/></svg>
+          <span class="circ-label">Word</span>
+        </div>
+        <div class="circ-skill">
+          <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="94"/></svg>
+          <span class="circ-label">GLP</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LAB EQUIPMENT ===================== -->
+<section class="section" id="equipment">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">05 · LAB &amp; PILOT-PLANT EQUIPMENT</p>
+    <h2 class="section-title reveal-up">Hands-on with the hardware behind the formula</h2>
+
+    <div class="equipment-grid">
+      <div class="equip-card glass reveal-up"><div class="eq-icon">⚙</div><h4>Extruder</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">🌬</div><h4>Fluid Bed Dryer</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">💧</div><h4>Spray Dryer</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">🎗</div><h4>Ribbon Blender</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">⬤</div><h4>Bead Mill</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">◉</div><h4>Ball Mill</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">🔩</div><h4>Hydraulic Pellet Presser</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">◐</div><h4>Spheroniser</h4></div>
+      <div class="equip-card glass reveal-up"><div class="eq-icon">💊</div><h4>Tablet Coating Machine</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS / RESEARCH ===================== -->
+<section class="section section-alt" id="research">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">06 · RESEARCH</p>
+    <h2 class="section-title reveal-up">Academic research that laid the foundation</h2>
+  </div>
+  <div class="container" id="projects">
+    <div class="project-card glass reveal-up">
+      <div class="project-visual">
+        <svg viewBox="0 0 200 160"><circle cx="60" cy="50" r="10" class="mol-node"/><circle cx="120" cy="40" r="10" class="mol-node"/><circle cx="150" cy="90" r="10" class="mol-node"/><circle cx="90" cy="110" r="10" class="mol-node"/><circle cx="40" cy="100" r="10" class="mol-node"/><line x1="60" y1="50" x2="120" y2="40" class="mol-bond"/><line x1="120" y1="40" x2="150" y2="90" class="mol-bond"/><line x1="150" y1="90" x2="90" y2="110" class="mol-bond"/><line x1="90" y1="110" x2="40" y2="100" class="mol-bond"/><line x1="40" y1="100" x2="60" y2="50" class="mol-bond"/></svg>
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Organic Chemistry Research</span>
+        <h3>Biologically Active Derivatives of Isatin</h3>
+        <p>Investigated the synthesis and biological activity of Isatin-derived compounds, examining structure-activity relationships to identify candidates of pharmacological interest.</p>
+        <div class="project-meta">
+          <div><span class="pm-label">Technology</span><span class="pm-value">Organic Synthesis &amp; Characterization</span></div>
+          <div><span class="pm-label">Guided by</span><span class="pm-value">Prof. Dr. K. M. Borse, Ph.D.</span></div>
+          <div><span class="pm-label">Institution</span><span class="pm-value">SSVPS Science College, Dhule</span></div>
+        </div>
+        <a href="#contact" class="btn btn-outline btn-sm">Discuss This Work
+          <svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section class="section" id="education">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">07 · EDUCATION</p>
+    <h2 class="section-title reveal-up">Academic record</h2>
+
+    <div class="timeline edu-timeline">
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass">
+          <span class="tl-duration">Jul 2023</span>
+          <h3 class="tl-role">M.Sc. in Organic Chemistry</h3>
+          <p class="tl-company">Shri Shivaji Vidya Prasarak S. Science College, Dhule</p>
+          <div class="gpa-badge">GPA 75.75%</div>
+        </div>
+      </div>
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot outline"></div>
+        <div class="timeline-content glass timeline-content-alt">
+          <span class="tl-duration">May 2021</span>
+          <h3 class="tl-role">B.Sc. in Chemistry</h3>
+          <p class="tl-company">NYNC College, Chalisgaon, Jalgaon</p>
+          <div class="gpa-badge">GPA 79.8%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LANGUAGES ===================== -->
+<section class="section section-alt" id="languages">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">08 · LANGUAGES</p>
+    <h2 class="section-title reveal-up">Communication</h2>
+    <div class="lang-grid">
+      <div class="lang-circle reveal-up">
+        <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="95"/></svg>
+        <span class="circ-label">English</span>
+        <span class="lang-level">Professional</span>
+      </div>
+      <div class="lang-circle reveal-up">
+        <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="100"/></svg>
+        <span class="circ-label">Hindi</span>
+        <span class="lang-level">Native</span>
+      </div>
+      <div class="lang-circle reveal-up">
+        <svg viewBox="0 0 120 120"><circle class="circ-track" cx="60" cy="60" r="52"/><circle class="circ-fill" cx="60" cy="60" r="52" data-pct="100"/></svg>
+        <span class="circ-label">Marathi</span>
+        <span class="lang-level">Native</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROFESSIONAL STRENGTHS ===================== -->
+<section class="section" id="strengths">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">09 · STRENGTHS</p>
+    <h2 class="section-title reveal-up">How I work</h2>
+    <div class="strengths-grid">
+      <div class="strength-card glass reveal-up"><div class="st-icon">💬</div><h4>Communication</h4></div>
+      <div class="strength-card glass reveal-up"><div class="st-icon">🧩</div><h4>Problem Solving</h4></div>
+      <div class="strength-card glass reveal-up"><div class="st-icon">🔬</div><h4>Research</h4></div>
+      <div class="strength-card glass reveal-up"><div class="st-icon">🧭</div><h4>Leadership</h4></div>
+      <div class="strength-card glass reveal-up"><div class="st-icon">📊</div><h4>Analytical Thinking</h4></div>
+      <div class="strength-card glass reveal-up"><div class="st-icon">🤝</div><h4>Teamwork</h4></div>
+      <div class="strength-card glass reveal-up"><div class="st-icon">🎯</div><h4>Attention to Detail</h4></div>
+      <div class="strength-card glass reveal-up"><div class="st-icon">📈</div><h4>Continuous Learning</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+<section class="section section-alt achievements-section" id="achievements">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">10 · SNAPSHOT</p>
+    <h2 class="section-title reveal-up">At a glance</h2>
+    <div class="achieve-grid">
+      <div class="achieve-card reveal-up">
+        <span class="achieve-num" data-count="1">0</span>
+        <p>Research Project</p>
+      </div>
+      <div class="achieve-card reveal-up">
+        <span class="achieve-num" data-count="2">0</span>
+        <p>Yrs Industrial Experience</p>
+      </div>
+      <div class="achieve-card reveal-up">
+        <span class="achieve-num" data-count="12">0</span>
+        <p>Scientific Skills</p>
+      </div>
+      <div class="achieve-card reveal-up">
+        <span class="achieve-num" data-count="9">0</span>
+        <p>Lab Equipment Handled</p>
+      </div>
+      <div class="achieve-card reveal-up">
+        <span class="achieve-num" data-count="6">0</span>
+        <p>Formulation Formats</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT SECTION ===================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">11 · CONTACT</p>
+    <h2 class="section-title reveal-up">Let's talk formulation</h2>
+    <p class="section-sub reveal-up">Open to research scientist &amp; formulation R&amp;D roles. Reach out — I reply quickly.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal-up">
+        <a href="tel:+919545877790" class="contact-item">
+          <span class="ci-icon"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.25 1z"/></svg></span>
+          <span>+91-9545877790</span>
+        </a>
+        <a href="mailto:sonawanepraful38@gmail.com" class="contact-item">
+          <span class="ci-icon"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M2 4h20v16H2zm2 2v.4l8 5.6 8-5.6V6zm16 2.4-8 5.6-8-5.6V18h16z"/></svg></span>
+          <span>sonawanepraful38@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/prafullasonawane/" target="_blank" rel="noopener" class="contact-item">
+          <span class="ci-icon"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg></span>
+          <span>Prafulla Sonawane</span>
+        </a>
+        <a href="assets/Prafulla_Sonawane_Resume.pdf" download class="contact-item">
+          <span class="ci-icon"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 3v10.6l3.3-3.3 1.4 1.4-5.7 5.7-5.7-5.7 1.4-1.4L10 13.6V3zM5 19h14v2H5z"/></svg></span>
+          <span>Download Résumé (PDF)</span>
+        </a>
+      </div>
+
+  
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo">Prafulla<span class="logo-dot">.</span></span>
+      <p>Research Scientist — Formulation R&amp;D</p>
+    </div>
+    <div class="footer-social">
+      <a href="mailto:sonawanepraful38@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="17" height="17"><path fill="currentColor" d="M2 4h20v16H2zm2 2v.4l8 5.6 8-5.6V6zm16 2.4-8 5.6-8-5.6V18h16z"/></svg></a>
+      <a href="https://www.linkedin.com/in/prafulla-sonawane" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="17" height="17"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg></a>
+      <a href="tel:+919545877790" aria-label="Phone"><svg viewBox="0 0 24 24" width="17" height="17"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.25 1z"/></svg></a>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Prafulla Sunil Sonawane. All rights reserved.</p>
+  </div>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 5l7 7-1.4 1.4L13 8.8V19h-2V8.8l-4.6 4.6L5 12z"/></svg>
+  </button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
